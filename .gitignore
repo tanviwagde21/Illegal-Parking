@@ -1,0 +1,27 @@
+# Virtual Environment
+venv/
+env/
+.env
+
+# Video files (too large for Git)
+*.mp4
+venv/my_parking_video.mp4
+*.avi
+*.mkv
+
+# Machine Learning Models (YOLO weights are too large for Git)
+*.pt
+*.onnx
+
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Ultralytics / YOLO runs folder
+runs/
+yolov8n.pt
+yolov8m.pt
+
+# Temporary / Scratch files
+scratch_test.py
